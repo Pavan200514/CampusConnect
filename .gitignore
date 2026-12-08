@@ -1,0 +1,40 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Spring Boot configuration containing secrets
+campusconnect/src/main/resources/application.properties
+
+# Java / Maven
+**/target/
+*.class
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# Python
+**/__pycache__/
+*.py[cod]
+**/.venv/
+**/venv/
+
+# IDE and editor files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+
+# Uploaded complaint attachments and local data
+campusconnect/uploads/
+
+# Generated classpath
+campusconnect/classpath.txt

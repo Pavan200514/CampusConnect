@@ -1,0 +1,5 @@
+ALTER TABLE ai_recommendations
+ADD COLUMN safety_flag BOOLEAN NOT NULL DEFAULT FALSE,
+ADD COLUMN privacy_flag BOOLEAN NOT NULL DEFAULT FALSE,
+ADD COLUMN safety_reasons TEXT,
+ADD COLUMN privacy_reasons TEXT;

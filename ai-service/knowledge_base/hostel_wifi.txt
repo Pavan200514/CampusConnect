@@ -1,0 +1,24 @@
+
+CAMPUS HOSTEL WIFI TROUBLESHOOTING GUIDE
+
+1. Common Wi-Fi Problems
+Students may experience Wi-Fi disconnection, slow internet speed, login failures, or inability to connect to the hostel network.
+
+2. Basic Troubleshooting
+- Check whether Wi-Fi is enabled on the device.
+- Disconnect from the hostel Wi-Fi and reconnect.
+- Restart the device.
+- Forget the saved hostel Wi-Fi network and connect again.
+- Verify that the student is using the correct login credentials.
+
+3. Persistent Connection Problems
+If the issue continues after basic troubleshooting, students should report the problem to the campus IT support team.
+
+4. Network-Wide Problems
+If multiple students experience the same connectivity issue, the IT support team should inspect the hostel network equipment and investigate possible network outages.
+
+5. Escalation
+If the issue remains unresolved, the complaint should be forwarded to the campus network administrator.
+
+NOTE
+This is a sample institutional document created for the CampusConnect project. It is not an official college policy.
