@@ -361,16 +361,18 @@ Install the Python dependencies:
 pip install -r requirements.txt
 ```
 
-Create a local `.env` file in the `ai-service` directory with the following configuration variables:
+Copy the example configuration file:
 
-```text
-OLLAMA_BASE_URL
-OLLAMA_MODEL
-OLLAMA_EMBEDDING_MODEL
-CONFIDENCE_THRESHOLD
-```
+On Windows PowerShell:
 
-Set their values according to your local Ollama configuration.
+Copy-Item .env.example .env
+
+On Linux/macOS:
+
+cp .env.example .env
+
+Review the values in `.env` and adjust them to match your local Ollama configuration.
+Never commit your local `.env` file.
 
 Make sure Ollama is running and both required models are available:
 
@@ -427,7 +429,22 @@ Install dependencies:
 npm install
 ```
 
-Configure `VITE_API_BASE_URL` in the frontend's local `.env` file to point to the Spring Boot backend API.
+Copy the example configuration file:
+
+On Windows PowerShell:
+
+Copy-Item .env.example .env
+
+On Linux/macOS:
+
+cp .env.example .env
+
+The default configuration points to the Spring Boot backend at:
+
+http://localhost:8080
+
+Adjust the URL if your backend uses a different address.
+Never commit your local .env file.
 
 For local development, the backend runs at:
 
